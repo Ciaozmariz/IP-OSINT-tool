@@ -32,7 +32,6 @@ label_risultato = tk.Label(finestra, text="")
 label_risultato.pack()
 
 def cerca_osint():
-    # Qui prenderemo il nome da un campo di testo (che aggiungeremo)
     nome_utente = campo_input.get() 
     
     url = f"https://github.com/{nome_utente}"
